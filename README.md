@@ -1,1 +1,2 @@
 # staking-lab
+taking documentation
